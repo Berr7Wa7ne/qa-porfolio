@@ -15,6 +15,7 @@ import qampusplusLogo from "../../public/projects/logos/qampusplus.png";
 import qampuspayLogo from "../../public/projects/logos/qampuspay.png";
 import moversePortfolioLogo from "../../public/projects/logos/moverse-portfolio.png";
 import moverseAgentLogo from "../../public/projects/logos/moverse-agent.png";
+import chessnmatesLogo from "../../public/projects/logos/chessnmates-logo.png";
 
 export const PROJECT_IMAGES = {
   nextboss,
@@ -37,6 +38,7 @@ export const PROJECT_LOGOS = {
   occupy: occupyLogo,
   trx: trxLogo,
   qampusplus: qampusplusLogo,
+  chessnmates: chessnmatesLogo,
   qampuspay: qampuspayLogo,
   "moverse-portfolio": moversePortfolioLogo,
   "moverse-agent": moverseAgentLogo,

@@ -11,6 +11,16 @@ const Work = ({ isDesktop }) => {
   const tabItems = useMemo(
     () => [
       {
+        title: "Chess n Mates",
+        value: "chessnmates",
+        content: (
+          <StickyScroll
+            isDesktop={isDesktop}
+            contentItems={WORK_CONTENTS.CHESSNMATES}
+          />
+        ),
+      },
+      {
         title: "Techvibes",
         value: "techvibes",
         content: (

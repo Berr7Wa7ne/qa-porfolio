@@ -53,16 +53,29 @@ const About1 = ({ clientHeight }) => {
       >
         <h2
           ref={quoteRef}
-          className="font-medium text-[2.70rem] md:text-6xl lg:text-[4rem] text-center"
+          className="font-medium text-xl md:text-3xl lg:text-4xl text-center"
         >
           <span className="about-1 leading-tight">
-            I&apos;m a passionate QA Engineer who is focused on catching
-            what others miss before users ever do.{" "}
+            I&apos;m a QA Automation Engineer with a strong background in
+            Software Engineering and hands-on experience designing test
+            infrastructure, developing automated regression frameworks,
+            and ensuring software quality across web, mobile, and
+            enterprise applications. Skilled in Playwright,
+            Appium, Jest, API testing with Postman, and CI/CD integration
+            using GitHub Actions and CircleCI. Experienced in manual and
+            exploratory testing, database validation, defect investigation,
+            code-level root cause analysis, third-party API integrations,
+            and business logic validation.{" "}
           </span>
+
           <span className="about-2 leading-tight">
-            Having built the apps I now test, I bring a developer&apos;s eye
-            to quality — sharp attention to detail, without losing sight of
-            the user experience.{" "}
+            Proficient in AI-assisted engineering using Cursor, Claude Code,
+            and GitHub Copilot, applying rigorous human review to ensure
+            correctness, reliability, and maintainability. Backed by
+            extensive software engineering experience across React,
+            Next.js, TypeScript, Node.js, and PostgreSQL, with a
+            product-minded approach to delivering dependable, scalable,
+            and high-quality software solutions.{" "}
           </span>
         </h2>
       </div>

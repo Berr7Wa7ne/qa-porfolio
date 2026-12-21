@@ -9,7 +9,7 @@ const Tab = ({ index, tab, activeTab, handleOnClick, setIsHovering }) => {
       onMouseDown={() => handleOnClick(index)}
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
-      className="relative px-4 py-1 rounded-full cursor-none"
+      className="relative px-4 py-1 rounded-full cursor-none whitespace-nowrap"
       style={{
         transformStyle: "preserve-3d",
       }}
